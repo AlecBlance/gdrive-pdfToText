@@ -2,6 +2,10 @@
   "name": "gdrive-pdftotext",
   "version": "2.0.0",
   "description": "Extract text from google drive pdf",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AlecBlance/gdrive-pdfToText.git"
+  },
   "main": "dist/index.js",
   "module": "dist/index.mjs",
   "types": "dist/index.d.ts",
